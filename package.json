@@ -10,15 +10,9 @@
   },
   "dependencies": {
     "mysql2": "3.26.6",
-    "next": "^16.6.0-canary.12",
+    "next": "16.6.0-canary.12",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "sequelize": "6.37.8"
-  },
-  "devDependencies": {
-    "@tailwindcss/turbopack": "4.3.3",
-    "eslint": "^10",
-    "eslint-config-next": "16.5.1",
-    "tailwindcss": "4.3.3"
   }
 }
