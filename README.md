@@ -277,7 +277,7 @@ These observations suggest a difference in dependency resolution and bundling be
 
 **Baiju Kumar Yadav**
 
-Full Stack Developer
+Software Developer
 
 - GitHub: [@Baiju2005](https://github.com/Baiju2005)
 - Linkedin : [Baiju Yadav](https://www.linkedin.com/in/baiju-yadav-4882b81aa)
